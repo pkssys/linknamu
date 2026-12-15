@@ -4,6 +4,8 @@ export type Profile = {
   name: string;
   bio: string;
   imageUrl: string;
+  /** 원형 프로필 사진의 지름(px) */
+  imageSize: number;
 };
 
 export type LinkItem = {
@@ -13,9 +15,10 @@ export type LinkItem = {
 };
 
 export const profile: Profile = {
-  name: "카이",
-  bio: "세계 최강 강태공",
-  imageUrl: "/profile-placeholder.svg",
+  name: "카 이",
+  bio: "프로그램 개발자 / 에이전트 마스터 / 세계 최강 강태공",
+  imageUrl: "/profile.jpg",
+  imageSize: 150,
 };
 
 export const links: LinkItem[] = [
